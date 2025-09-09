@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>tothebone</title>
+  <style>
+    body {
+      background-color: pink;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+
+    video {
+      width: 100%;
+      max-width: 650px;
+      margin-bottom: 25px;
+      border: 4px solid #d2b48c; /* optional border matching button color */
+    }
+
+    button {
+      background-color: #d2b48c; /* light brown */
+      color: black;
+      border: none;
+      padding: 12px 24px;
+      margin: 10px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #c0a670;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>ttb.</h1>
+
+  <video id="myVideo" controls>
+    <source src="ttb.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+  </video>
+
+  <div>
+    <button onclick="playVideo()">Play</button>
+    <button onclick="pauseVideo()">Pause</button>
+  </div>
+
+  <script>
+    const video = document.getElementById('myVideo');
+
+    function playVideo() {
+      video.play();
+    }
+
+    function pauseVideo() {
+      video.pause();
+    }
+  </script>
+
+</body>
+</html>
